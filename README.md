@@ -33,5 +33,5 @@ src/
 
 ## 🧠 Conceitos Aplicados
 Espaço para destacar o que você praticou e aprendeu tecnicamente:
-* Classes, atributos e membros estáticos
+* Classes, atributos e membros estáticos, método
 
