@@ -1,9 +1,9 @@
 package entities;
 
 public class Product {
-    String name;
-    Double price;
-    int quantity;
+    public String name;
+    public Double price;
+    public int quantity;
 
     public Double totalValueinStock() {
         double valueStock = price * quantity;
